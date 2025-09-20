@@ -1,0 +1,7 @@
+{
+  "name": "Gemini SAT Reading Trainer",
+  "description": "A personalized AI coach for a high school student aiming to improve their SAT reading score. The tutor analyzes mistakes, identifies patterns, and provides targeted practice questions in a supportive environment. All interactions are in Chinese, with original SAT text cited in English.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
